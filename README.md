@@ -90,7 +90,8 @@ To attach all parts, I used M2 heat inserts to insert M2 screws.
 |Encoder | EC11 Rotary Encoder | Volume/scroll knob | [Octopart](https://octopart.com/part/alps/EC11J0924411) | 1 | $3 |
 | PCB | JLCPCB | To hold the keys | [JLCPCB](https://jlcpcb.com/) | 1 | $20 (including shipping) |
 | Physical parts | Locally printed | Main case | - | Case, Top, and switch layer | $10 (expected) |
-| **Total** | | | | | **$50** |
+| Screws | M2x12 mm | To hold all the printed parts together | [BDTronics](https://www.bdtronics.com/m2-carbon-steel-phillips-ultra-thin-flat-head-screw.html) | 4 (minimum 10 pieces order) | $1.00 |
+| **Total** | | | | | **$51** |
 
 
 
