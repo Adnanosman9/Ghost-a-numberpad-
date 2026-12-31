@@ -7,4 +7,6 @@
 |Encoder | EC11 Rotary Encoder | Volume/scroll knob | [Octopart](https://octopart.com/part/alps/EC11J0924411) | 1 | $3 |
 | PCB | JLCPCB | To hold the keys | [JLCPCB](https://jlcpcb.com/) | 1 | $20 (including shipping) |
 | Physical parts | Locally printed | Main case | - | Case, Top, and switch layer | $10 (expected) |
+| Screws | M2x12 mm | To hold all the printed parts together | [BDTronics](https://www.bdtronics.com/m2-carbon-steel-phillips-ultra-thin-flat-head-screw.html) | 4 (minimum 10 pieces order) | $1.00 |
+| Screws | M2x5 | TO hold the display | [Daraz](https://www.daraz.com.bd/products/20pcs-black-carbon-steel-hex-socket-screw-set-m2-m3-m4-m5-flat-head-allen-bolts-for-electronics-precision-assembly-i569637634-s2618263225.html?) | 4 (minimum 20p order) | $2 |
 | **Total** | | | | | **$50** |
